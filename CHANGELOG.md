@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-07)
+## Unreleased (2026-11-29)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`723feb5`](https://github.com/stdlib-js/stdlib/commit/723feb5a718b6014336fd5ab4ea2f3f2b5f66a08) - **refactor:** use `constants/float64/nan` in `stats/base/dists/arcsine/quantile` [(#16974)](https://github.com/stdlib-js/stdlib/pull/16974) _(by Debojit Dey)_
 -   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
 -   [`7d2cca4`](https://github.com/stdlib-js/stdlib/commit/7d2cca43f33dd41f2e520231e4a345eb691f6361) - **test:** migrate `stats/base/dists/arcsine/quantile` to ULP-based assertions [(#15082)](https://github.com/stdlib-js/stdlib/pull/15082) _(by Aryan kumar)_
 -   [`dbe4c82`](https://github.com/stdlib-js/stdlib/commit/dbe4c820ea98330253b4054a5bc9b04b2293415b) - **docs:** propagate fixes to sibling packages [(#12677)](https://github.com/stdlib-js/stdlib/pull/12677) _(by Philipp Burckhardt, Athan Reines)_
@@ -29,10 +30,11 @@
 
 ### Contributors
 
-A total of 4 people contributed to this release. Thank you to the following contributors:
+A total of 5 people contributed to this release. Thank you to the following contributors:
 
 -   Aryan kumar
 -   Athan Reines
+-   Debojit Dey
 -   Philipp Burckhardt
 -   anee3
 
